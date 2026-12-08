@@ -1,0 +1,20 @@
+{
+  "files": [
+    {
+      "path": "BTC-USDT-20261208-01.dat.gz",
+      "symbol": "BTC-USDT",
+      "first_record_at": "2026-12-08 01:36:46.116595Z",
+      "last_record_at": "2026-12-08 01:46:45.740208Z",
+      "record_count": 13713,
+      "size_bytes": 10999854
+    },
+    {
+      "path": "ETH-USDT-20261208-01.dat.gz",
+      "symbol": "ETH-USDT",
+      "first_record_at": "2026-12-08 01:36:46.116610Z",
+      "last_record_at": "2026-12-08 01:46:45.776599Z",
+      "record_count": 11977,
+      "size_bytes": 7196447
+    }
+  ]
+}

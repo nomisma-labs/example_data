@@ -1,0 +1,20 @@
+{
+  "files": [
+    {
+      "path": "BTC-USDT-SWAP-20261208-01.dat.gz",
+      "symbol": "BTC-USDT-SWAP",
+      "first_record_at": "2026-12-08 01:36:46.100543Z",
+      "last_record_at": "2026-12-08 01:46:45.765873Z",
+      "record_count": 28982,
+      "size_bytes": 20915754
+    },
+    {
+      "path": "ETH-USDT-SWAP-20261208-01.dat.gz",
+      "symbol": "ETH-USDT-SWAP",
+      "first_record_at": "2026-12-08 01:36:46.100590Z",
+      "last_record_at": "2026-12-08 01:46:45.731946Z",
+      "record_count": 28327,
+      "size_bytes": 19628627
+    }
+  ]
+}
