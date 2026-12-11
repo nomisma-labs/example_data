@@ -1,0 +1,41 @@
+{
+  "app_control": {
+    "exit_after_sec": 600,
+    "health_check_period_msec": 2000
+  },
+  "log": {
+    "file": {
+      "path": "log/deribit_md_capture_spot.log",
+      "rotation_size": null
+    },
+    "level": "info"
+  },
+  "md_sink": {
+    "md_logger": {
+      "flush_ms": 2000,
+      "flush_records": 16384,
+      "store": {
+        "compression": true,
+        "datafile_prefix": "",
+        "folder_prefix": "data/deribit-spot"
+      }
+    }
+  },
+  "md_subscriber": {
+    "connection": {
+      "endpoint": null
+    },
+    "market": "deribit_spot",
+    "subscription": {
+      "channels": [
+        "ticker",
+        "trade",
+        "depth"
+      ],
+      "symbols": [
+        "BTC_USDT",
+        "ETH_USDT"
+      ]
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "files": [
+    {
+      "path": "BTC_USDC-PERPETUAL-20261210-05.dat.gz",
+      "symbol": "BTC_USDC-PERPETUAL",
+      "first_record_at": "2026-12-10 05:53:37.623613Z",
+      "last_record_at": "2026-12-10 05:59:59.941943Z",
+      "record_count": 2710,
+      "size_bytes": 3755513
+    },
+    {
+      "path": "ETH_USDC-PERPETUAL-20261210-05.dat.gz",
+      "symbol": "ETH_USDC-PERPETUAL",
+      "first_record_at": "2026-12-10 05:53:37.623613Z",
+      "last_record_at": "2026-12-10 05:59:59.941950Z",
+      "record_count": 2670,
+      "size_bytes": 3264420
+    },
+    {
+      "path": "BTC_USDC-PERPETUAL-20261210-06.dat.gz",
+      "symbol": "BTC_USDC-PERPETUAL",
+      "first_record_at": "2026-12-10 06:00:00.270587Z",
+      "last_record_at": "2026-12-10 06:03:36.743038Z",
+      "record_count": 1636,
+      "size_bytes": 2419070
+    },
+    {
+      "path": "ETH_USDC-PERPETUAL-20261210-06.dat.gz",
+      "symbol": "ETH_USDC-PERPETUAL",
+      "first_record_at": "2026-12-10 06:00:00.262653Z",
+      "last_record_at": "2026-12-10 06:03:36.737345Z",
+      "record_count": 1646,
+      "size_bytes": 2388965
+    }
+  ]
+}

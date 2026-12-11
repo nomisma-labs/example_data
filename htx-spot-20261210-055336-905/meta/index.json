@@ -1,0 +1,36 @@
+{
+  "files": [
+    {
+      "path": "btcusdt-20261210-05.dat.gz",
+      "symbol": "btcusdt",
+      "first_record_at": "2026-12-10 05:53:37.213166Z",
+      "last_record_at": "2026-12-10 05:59:59.846012Z",
+      "record_count": 11194,
+      "size_bytes": 4602268
+    },
+    {
+      "path": "ethusdt-20261210-05.dat.gz",
+      "symbol": "ethusdt",
+      "first_record_at": "2026-12-10 05:53:37.814472Z",
+      "last_record_at": "2026-12-10 05:59:59.984631Z",
+      "record_count": 1864,
+      "size_bytes": 2616956
+    },
+    {
+      "path": "btcusdt-20261210-06.dat.gz",
+      "symbol": "btcusdt",
+      "first_record_at": "2026-12-10 06:00:00.064088Z",
+      "last_record_at": "2026-12-10 06:03:36.474235Z",
+      "record_count": 6736,
+      "size_bytes": 2689491
+    },
+    {
+      "path": "ethusdt-20261210-06.dat.gz",
+      "symbol": "ethusdt",
+      "first_record_at": "2026-12-10 06:00:00.559451Z",
+      "last_record_at": "2026-12-10 06:03:35.984465Z",
+      "record_count": 2158,
+      "size_bytes": 1679673
+    }
+  ]
+}

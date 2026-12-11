@@ -1,0 +1,36 @@
+{
+  "files": [
+    {
+      "path": "BTC-USD-20261210-05.dat.gz",
+      "symbol": "BTC-USD",
+      "first_record_at": "2026-12-10 05:53:38.155827Z",
+      "last_record_at": "2026-12-10 05:59:59.981466Z",
+      "record_count": 16443,
+      "size_bytes": 9809498
+    },
+    {
+      "path": "ETH-USD-20261210-05.dat.gz",
+      "symbol": "ETH-USD",
+      "first_record_at": "2026-12-10 05:53:38.155827Z",
+      "last_record_at": "2026-12-10 05:59:59.986464Z",
+      "record_count": 7322,
+      "size_bytes": 5143981
+    },
+    {
+      "path": "BTC-USD-20261210-06.dat.gz",
+      "symbol": "BTC-USD",
+      "first_record_at": "2026-12-10 06:00:00.048687Z",
+      "last_record_at": "2026-12-10 06:03:36.870952Z",
+      "record_count": 11063,
+      "size_bytes": 6563082
+    },
+    {
+      "path": "ETH-USD-20261210-06.dat.gz",
+      "symbol": "ETH-USD",
+      "first_record_at": "2026-12-10 06:00:00.048711Z",
+      "last_record_at": "2026-12-10 06:03:36.856423Z",
+      "record_count": 5016,
+      "size_bytes": 4007582
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "files": [
+    {
+      "path": "BTCUSD-PERP-20261210-05.dat.gz",
+      "symbol": "BTCUSD-PERP",
+      "first_record_at": "2026-12-10 05:53:38.300262Z",
+      "last_record_at": "2026-12-10 05:59:59.660950Z",
+      "record_count": 2328,
+      "size_bytes": 1141803
+    },
+    {
+      "path": "ETHUSD-PERP-20261210-05.dat.gz",
+      "symbol": "ETHUSD-PERP",
+      "first_record_at": "2026-12-10 05:53:38.300277Z",
+      "last_record_at": "2026-12-10 05:59:59.993997Z",
+      "record_count": 1920,
+      "size_bytes": 1003359
+    },
+    {
+      "path": "BTCUSD-PERP-20261210-06.dat.gz",
+      "symbol": "BTCUSD-PERP",
+      "first_record_at": "2026-12-10 06:00:00.058959Z",
+      "last_record_at": "2026-12-10 06:03:36.848710Z",
+      "record_count": 1330,
+      "size_bytes": 643881
+    },
+    {
+      "path": "ETHUSD-PERP-20261210-06.dat.gz",
+      "symbol": "ETHUSD-PERP",
+      "first_record_at": "2026-12-10 06:00:00.130314Z",
+      "last_record_at": "2026-12-10 06:03:36.855639Z",
+      "record_count": 1524,
+      "size_bytes": 715124
+    }
+  ]
+}
