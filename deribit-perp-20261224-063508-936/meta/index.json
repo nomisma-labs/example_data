@@ -1,0 +1,76 @@
+{
+  "files": [
+    {
+      "path": "BTC-PERPETUAL-20261224-06.dat.gz",
+      "symbol": "BTC-PERPETUAL",
+      "first_record_at": "2026-12-24 06:35:09.752978Z",
+      "last_record_at": "2026-12-24 06:59:59.699954Z",
+      "record_count": 10836,
+      "size_bytes": 13583395,
+      "stats": {
+        "skipped_control_count": 1,
+        "skipped_no_timestamp_count": 0,
+        "negative_latency_count": 0,
+        "negative_latency_ratio": 0.0,
+        "mean_latency_us": 152336.63811721274,
+        "stddev_latency_us": 78503.0763827524,
+        "updates_per_second": 7.272742033472204,
+        "bytes_per_second": 9116.696915259889
+      }
+    },
+    {
+      "path": "ETH-PERPETUAL-20261224-06.dat.gz",
+      "symbol": "ETH-PERPETUAL",
+      "first_record_at": "2026-12-24 06:35:09.752978Z",
+      "last_record_at": "2026-12-24 06:59:59.940528Z",
+      "record_count": 8415,
+      "size_bytes": 6337112,
+      "stats": {
+        "skipped_control_count": 1,
+        "skipped_no_timestamp_count": 0,
+        "negative_latency_count": 0,
+        "negative_latency_ratio": 0.0,
+        "mean_latency_us": 178057.1012598051,
+        "stddev_latency_us": 77342.27817897325,
+        "updates_per_second": 5.646940212324281,
+        "bytes_per_second": 4252.56002172344
+      }
+    },
+    {
+      "path": "BTC-PERPETUAL-20261224-07.dat.gz",
+      "symbol": "BTC-PERPETUAL",
+      "first_record_at": "2026-12-24 07:00:00.024756Z",
+      "last_record_at": "2026-12-24 07:35:08.620656Z",
+      "record_count": 15335,
+      "size_bytes": 21474028,
+      "stats": {
+        "skipped_control_count": 0,
+        "skipped_no_timestamp_count": 0,
+        "negative_latency_count": 0,
+        "negative_latency_ratio": 0.0,
+        "mean_latency_us": 156333.34222367135,
+        "stddev_latency_us": 77793.65837182524,
+        "updates_per_second": 7.272612073275871,
+        "bytes_per_second": 10184.041427757686
+      }
+    },
+    {
+      "path": "ETH-PERPETUAL-20261224-07.dat.gz",
+      "symbol": "ETH-PERPETUAL",
+      "first_record_at": "2026-12-24 07:00:00.266183Z",
+      "last_record_at": "2026-12-24 07:35:08.696712Z",
+      "record_count": 12226,
+      "size_bytes": 10701944,
+      "stats": {
+        "skipped_control_count": 0,
+        "skipped_no_timestamp_count": 0,
+        "negative_latency_count": 0,
+        "negative_latency_ratio": 0.0,
+        "mean_latency_us": 181389.55267462783,
+        "stddev_latency_us": 77357.95298083426,
+        "updates_per_second": 5.798625959850157,
+        "bytes_per_second": 5075.786872179177
+      }
+    }
+  ]
+}

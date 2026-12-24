@@ -1,0 +1,76 @@
+{
+  "files": [
+    {
+      "path": "btcusdt-20261224-06.dat.gz",
+      "symbol": "btcusdt",
+      "first_record_at": "2026-12-24 06:35:09.239487Z",
+      "last_record_at": "2026-12-24 06:59:59.772980Z",
+      "record_count": 15119,
+      "size_bytes": 12261399,
+      "stats": {
+        "skipped_control_count": 301,
+        "skipped_no_timestamp_count": 0,
+        "negative_latency_count": 0,
+        "negative_latency_ratio": 0.0,
+        "mean_latency_us": 35069.90207855311,
+        "stddev_latency_us": 315447.1695490379,
+        "updates_per_second": 10.143348050213858,
+        "bytes_per_second": 8226.181469643769
+      }
+    },
+    {
+      "path": "ethusdt-20261224-06.dat.gz",
+      "symbol": "ethusdt",
+      "first_record_at": "2026-12-24 06:35:09.840680Z",
+      "last_record_at": "2026-12-24 06:59:59.973347Z",
+      "record_count": 11508,
+      "size_bytes": 11539900,
+      "stats": {
+        "skipped_control_count": 301,
+        "skipped_no_timestamp_count": 0,
+        "negative_latency_count": 0,
+        "negative_latency_ratio": 0.0,
+        "mean_latency_us": 33440.79432497546,
+        "stddev_latency_us": 22437.8517017044,
+        "updates_per_second": 7.722802308044428,
+        "bytes_per_second": 7744.209797932038
+      }
+    },
+    {
+      "path": "btcusdt-20261224-07.dat.gz",
+      "symbol": "btcusdt",
+      "first_record_at": "2026-12-24 07:00:00.091720Z",
+      "last_record_at": "2026-12-24 07:35:08.769823Z",
+      "record_count": 22239,
+      "size_bytes": 17333667,
+      "stats": {
+        "skipped_control_count": 422,
+        "skipped_no_timestamp_count": 0,
+        "negative_latency_count": 0,
+        "negative_latency_ratio": 0.0,
+        "mean_latency_us": 34839.387358481916,
+        "stddev_latency_us": 12353.599385814136,
+        "updates_per_second": 10.54641766723937,
+        "bytes_per_second": 8220.157915681642
+      }
+    },
+    {
+      "path": "ethusdt-20261224-07.dat.gz",
+      "symbol": "ethusdt",
+      "first_record_at": "2026-12-24 07:00:00.043189Z",
+      "last_record_at": "2026-12-24 07:35:08.226431Z",
+      "record_count": 18444,
+      "size_bytes": 16743595,
+      "stats": {
+        "skipped_control_count": 422,
+        "skipped_no_timestamp_count": 0,
+        "negative_latency_count": 0,
+        "negative_latency_ratio": 0.0,
+        "mean_latency_us": 35321.008101209634,
+        "stddev_latency_us": 12951.813193725047,
+        "updates_per_second": 8.748765113274722,
+        "bytes_per_second": 7942.1914881154335
+      }
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "files": [
+    {
+      "path": "BTCUSD-PERP-20261224-06.dat.gz",
+      "symbol": "BTCUSD-PERP",
+      "first_record_at": "2026-12-24 06:35:10.290274Z",
+      "last_record_at": "2026-12-24 06:59:59.930262Z",
+      "record_count": 75840,
+      "size_bytes": 33866196,
+      "stats": {
+        "skipped_control_count": 51,
+        "skipped_no_timestamp_count": 0,
+        "negative_latency_count": 0,
+        "negative_latency_ratio": 0.0,
+        "mean_latency_us": 33169.13567932022,
+        "stddev_latency_us": 11888.489319434128,
+        "updates_per_second": 50.911630065612876,
+        "bytes_per_second": 22734.483682509737
+      }
+    },
+    {
+      "path": "ETHUSD-PERP-20261224-06.dat.gz",
+      "symbol": "ETHUSD-PERP",
+      "first_record_at": "2026-12-24 06:35:10.290343Z",
+      "last_record_at": "2026-12-24 06:59:59.952977Z",
+      "record_count": 63072,
+      "size_bytes": 27200370,
+      "stats": {
+        "skipped_control_count": 51,
+        "skipped_no_timestamp_count": 0,
+        "negative_latency_count": 0,
+        "negative_latency_ratio": 0.0,
+        "mean_latency_us": 33412.252677678865,
+        "stddev_latency_us": 13552.12972006668,
+        "updates_per_second": 42.33978792274654,
+        "bytes_per_second": 18259.41617865673
+      }
+    },
+    {
+      "path": "BTCUSD-PERP-20261224-07.dat.gz",
+      "symbol": "BTCUSD-PERP",
+      "first_record_at": "2026-12-24 07:00:00.012301Z",
+      "last_record_at": "2026-12-24 07:35:08.932724Z",
+      "record_count": 100011,
+      "size_bytes": 44424081,
+      "stats": {
+        "skipped_control_count": 70,
+        "skipped_no_timestamp_count": 0,
+        "negative_latency_count": 0,
+        "negative_latency_ratio": 0.0,
+        "mean_latency_us": 36110.07338329614,
+        "stddev_latency_us": 25741.61552300168,
+        "updates_per_second": 47.42284199502012,
+        "bytes_per_second": 21064.844607462936
+      }
+    },
+    {
+      "path": "ETHUSD-PERP-20261224-07.dat.gz",
+      "symbol": "ETHUSD-PERP",
+      "first_record_at": "2026-12-24 07:00:00.059865Z",
+      "last_record_at": "2026-12-24 07:35:08.585837Z",
+      "record_count": 107352,
+      "size_bytes": 46373990,
+      "stats": {
+        "skipped_control_count": 70,
+        "skipped_no_timestamp_count": 0,
+        "negative_latency_count": 0,
+        "negative_latency_ratio": 0.0,
+        "mean_latency_us": 35743.74204433176,
+        "stddev_latency_us": 22907.484449192692,
+        "updates_per_second": 50.91329271043952,
+        "bytes_per_second": 21993.558825368837
+      }
+    }
+  ]
+}

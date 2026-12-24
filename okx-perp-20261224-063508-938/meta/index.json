@@ -1,0 +1,76 @@
+{
+  "files": [
+    {
+      "path": "BTC-USDT-SWAP-20261224-06.dat.gz",
+      "symbol": "BTC-USDT-SWAP",
+      "first_record_at": "2026-12-24 06:35:09.279232Z",
+      "last_record_at": "2026-12-24 06:59:59.945802Z",
+      "record_count": 58104,
+      "size_bytes": 37805340,
+      "stats": {
+        "skipped_control_count": 3,
+        "skipped_no_timestamp_count": 0,
+        "negative_latency_count": 0,
+        "negative_latency_ratio": 0.0,
+        "mean_latency_us": 74662.66823290478,
+        "stddev_latency_us": 79452.6335074278,
+        "updates_per_second": 38.97853562249001,
+        "bytes_per_second": 25361.365687566198
+      }
+    },
+    {
+      "path": "ETH-USDT-SWAP-20261224-06.dat.gz",
+      "symbol": "ETH-USDT-SWAP",
+      "first_record_at": "2026-12-24 06:35:09.279249Z",
+      "last_record_at": "2026-12-24 06:59:59.943384Z",
+      "record_count": 47595,
+      "size_bytes": 32833924,
+      "stats": {
+        "skipped_control_count": 3,
+        "skipped_no_timestamp_count": 0,
+        "negative_latency_count": 0,
+        "negative_latency_ratio": 0.0,
+        "mean_latency_us": 80167.28767439906,
+        "stddev_latency_us": 109324.51901118498,
+        "updates_per_second": 31.928721488962367,
+        "bytes_per_second": 22026.372828779437
+      }
+    },
+    {
+      "path": "BTC-USDT-SWAP-20261224-07.dat.gz",
+      "symbol": "BTC-USDT-SWAP",
+      "first_record_at": "2026-12-24 07:00:00.047256Z",
+      "last_record_at": "2026-12-24 07:35:08.904510Z",
+      "record_count": 73434,
+      "size_bytes": 50472241,
+      "stats": {
+        "skipped_control_count": 0,
+        "skipped_no_timestamp_count": 0,
+        "negative_latency_count": 0,
+        "negative_latency_ratio": 0.0,
+        "mean_latency_us": 92804.98783942043,
+        "stddev_latency_us": 135460.32025205423,
+        "updates_per_second": 34.82170254089659,
+        "bytes_per_second": 23933.455384078832
+      }
+    },
+    {
+      "path": "ETH-USDT-SWAP-20261224-07.dat.gz",
+      "symbol": "ETH-USDT-SWAP",
+      "first_record_at": "2026-12-24 07:00:00.011360Z",
+      "last_record_at": "2026-12-24 07:35:08.938185Z",
+      "record_count": 74557,
+      "size_bytes": 50311238,
+      "stats": {
+        "skipped_control_count": 0,
+        "skipped_no_timestamp_count": 0,
+        "negative_latency_count": 0,
+        "negative_latency_ratio": 0.0,
+        "mean_latency_us": 113316.99604329573,
+        "stddev_latency_us": 178282.9639247992,
+        "updates_per_second": 35.35305213825994,
+        "bytes_per_second": 23856.322278986612
+      }
+    }
+  ]
+}

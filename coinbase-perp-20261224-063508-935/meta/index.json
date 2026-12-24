@@ -1,0 +1,76 @@
+{
+  "files": [
+    {
+      "path": "BTC_USDC-PERPETUAL-20261224-06.dat.gz",
+      "symbol": "BTC_USDC-PERPETUAL",
+      "first_record_at": "2026-12-24 06:35:09.814094Z",
+      "last_record_at": "2026-12-24 06:59:59.768257Z",
+      "record_count": 10413,
+      "size_bytes": 14094640,
+      "stats": {
+        "skipped_control_count": 1,
+        "skipped_no_timestamp_count": 0,
+        "negative_latency_count": 0,
+        "negative_latency_ratio": 0.0,
+        "mean_latency_us": 184193.3474836727,
+        "stddev_latency_us": 78101.5672056383,
+        "updates_per_second": 6.988805601263318,
+        "bytes_per_second": 9459.780944952465
+      }
+    },
+    {
+      "path": "ETH_USDC-PERPETUAL-20261224-06.dat.gz",
+      "symbol": "ETH_USDC-PERPETUAL",
+      "first_record_at": "2026-12-24 06:35:09.814094Z",
+      "last_record_at": "2026-12-24 06:59:59.768251Z",
+      "record_count": 10149,
+      "size_bytes": 11217338,
+      "stats": {
+        "skipped_control_count": 1,
+        "skipped_no_timestamp_count": 0,
+        "negative_latency_count": 0,
+        "negative_latency_ratio": 0.0,
+        "mean_latency_us": 188133.465608987,
+        "stddev_latency_us": 79591.50216587321,
+        "updates_per_second": 6.811618969831164,
+        "bytes_per_second": 7528.6463998234285
+      }
+    },
+    {
+      "path": "BTC_USDC-PERPETUAL-20261224-07.dat.gz",
+      "symbol": "BTC_USDC-PERPETUAL",
+      "first_record_at": "2026-12-24 07:00:00.090372Z",
+      "last_record_at": "2026-12-24 07:35:08.868966Z",
+      "record_count": 14738,
+      "size_bytes": 19466476,
+      "stats": {
+        "skipped_control_count": 0,
+        "skipped_no_timestamp_count": 0,
+        "negative_latency_count": 0,
+        "negative_latency_ratio": 0.0,
+        "mean_latency_us": 184907.08949653956,
+        "stddev_latency_us": 78355.96424133674,
+        "updates_per_second": 6.988879743911133,
+        "bytes_per_second": 9231.161609562507
+      }
+    },
+    {
+      "path": "ETH_USDC-PERPETUAL-20261224-07.dat.gz",
+      "symbol": "ETH_USDC-PERPETUAL",
+      "first_record_at": "2026-12-24 07:00:00.098167Z",
+      "last_record_at": "2026-12-24 07:35:08.868959Z",
+      "record_count": 13777,
+      "size_bytes": 16200683,
+      "stats": {
+        "skipped_control_count": 0,
+        "skipped_no_timestamp_count": 0,
+        "negative_latency_count": 0,
+        "negative_latency_ratio": 0.0,
+        "mean_latency_us": 189767.5107788343,
+        "stddev_latency_us": 78442.28950528071,
+        "updates_per_second": 6.53318988116941,
+        "bytes_per_second": 7682.524369865229
+      }
+    }
+  ]
+}

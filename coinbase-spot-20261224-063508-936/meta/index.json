@@ -1,0 +1,76 @@
+{
+  "files": [
+    {
+      "path": "BTC-USD-20261224-06.dat.gz",
+      "symbol": "BTC-USD",
+      "first_record_at": "2026-12-24 06:35:10.185691Z",
+      "last_record_at": "2026-12-24 06:59:59.986359Z",
+      "record_count": 51639,
+      "size_bytes": 26999973,
+      "stats": {
+        "skipped_control_count": 1490,
+        "skipped_no_timestamp_count": 0,
+        "negative_latency_count": 0,
+        "negative_latency_ratio": 0.0,
+        "mean_latency_us": 143892.63905561427,
+        "stddev_latency_us": 53720.253368094534,
+        "updates_per_second": 34.661684015300764,
+        "bytes_per_second": 18123.211769159978
+      }
+    },
+    {
+      "path": "ETH-USD-20261224-06.dat.gz",
+      "symbol": "ETH-USD",
+      "first_record_at": "2026-12-24 06:35:10.185691Z",
+      "last_record_at": "2026-12-24 06:59:59.943144Z",
+      "record_count": 26857,
+      "size_bytes": 14158060,
+      "stats": {
+        "skipped_control_count": 1490,
+        "skipped_no_timestamp_count": 0,
+        "negative_latency_count": 0,
+        "negative_latency_ratio": 0.0,
+        "mean_latency_us": 144954.95714905192,
+        "stddev_latency_us": 53251.10084652109,
+        "updates_per_second": 18.02776683272616,
+        "bytes_per_second": 9503.600718015674
+      }
+    },
+    {
+      "path": "BTC-USD-20261224-07.dat.gz",
+      "symbol": "BTC-USD",
+      "first_record_at": "2026-12-24 07:00:00.033951Z",
+      "last_record_at": "2026-12-24 07:35:08.833579Z",
+      "record_count": 67748,
+      "size_bytes": 34134359,
+      "stats": {
+        "skipped_control_count": 2109,
+        "skipped_no_timestamp_count": 0,
+        "negative_latency_count": 0,
+        "negative_latency_ratio": 0.0,
+        "mean_latency_us": 147050.62659394566,
+        "stddev_latency_us": 55968.41516555644,
+        "updates_per_second": 32.126333436549714,
+        "bytes_per_second": 16186.629847034474
+      }
+    },
+    {
+      "path": "ETH-USD-20261224-07.dat.gz",
+      "symbol": "ETH-USD",
+      "first_record_at": "2026-12-24 07:00:00.002417Z",
+      "last_record_at": "2026-12-24 07:35:08.899875Z",
+      "record_count": 40428,
+      "size_bytes": 21425091,
+      "stats": {
+        "skipped_control_count": 2109,
+        "skipped_no_timestamp_count": 0,
+        "negative_latency_count": 0,
+        "negative_latency_ratio": 0.0,
+        "mean_latency_us": 146438.67238184714,
+        "stddev_latency_us": 50766.550409168,
+        "updates_per_second": 19.170206615138326,
+        "bytes_per_second": 10159.380162712492
+      }
+    }
+  ]
+}
